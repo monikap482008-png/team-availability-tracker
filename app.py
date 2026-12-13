@@ -73,7 +73,7 @@ def home():
 def get_members():
     return jsonify(load_data())
 
-@app.route("/api/members/<int>(member_id)", methods=["POST"])
+@app.route("/api/members/<int:member_id>", methods=["POST"])
 def update_member(member_id):
     members = load_data()
     data = request.get_json()
